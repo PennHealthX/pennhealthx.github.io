@@ -4,18 +4,12 @@ title: PennHealthX Upcoming Events
 
 # Upcoming Events
 
-## Innovation & Entrepreneurship in Medicine Series :book:
+## Lunch Talk with Dr. Jonathan Wakim, MD/MBA 🍔
 
-Are you interested in healthcare innovation, entrepreneurship, medical devices, startups, or learning how clinical ideas become real-world solutions? This fall, PennHealthX is offering Innovation & Entrepreneurship in Medicine, a new seminar series designed to introduce medical students to the process of identifying clinical problems, developing innovative solutions, and translating those ideas into practice. Attending this seminar series counts towards completion of your HMET certificate!
+PennHealthX invites you to an exciting lunch talk with Dr. Jonathan Wakim, MD/MBA, former PennMed alumnus ('24) and current Senior Director of R&D Operations at Vizient, tomorrow at 12:00 p.m. in JMEC 505 E/W. In this role, Dr. Wakim leads the development of Vizient's portfolio of AI-driven solutions for performance improvement. Dr. Wakim's experiences during his time at Penn include being a venture fellow at Rock Health Capital, Director of VC at MD+, and HealthX President.
 
-Across 12 weekly sessions, you’ll learn about:
-- Identifying and validating unmet clinical needs
-- Understanding patients, clinicians, and other healthcare stakeholders
-- Ideation, prototyping, and minimum viable products
-- Intellectual property and patenting
-- Navigating the FDA and regulatory pathway
-- Clinical validation and translational research
-- Funding, commercialization, and pitching to investors
-- Lessons and experiences from physician entrepreneurs
+Join us for this informal conversation with a recent grad on his career journey since medical school, the decision on whether to pursue residency, finding roles in industry, and much more! Don Barriga will be served.
 
-Sessions are highly interactive and case-based, with students working in teams throughout the series to develop a healthcare innovation and ultimately pitch their idea to win prizes! Everyone can participate! No prior experience in entrepreneurship, business, or engineering is required. Dinner or snacks provided at every session. Whether you already have an idea for a medical innovation or are simply curious about entrepreneurship, this is an opportunity to learn from experts, explore the entrepreneurial process, and get hands-on experience developing a healthcare innovation.
+📍 Location: JMEC 505 E/W
+
+📆 Date: December 8, 12-1pm
