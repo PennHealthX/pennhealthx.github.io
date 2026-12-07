@@ -10,6 +10,6 @@ PennHealthX invites you to an exciting lunch talk with Dr. Jonathan Wakim, MD/MB
 
 Join us for this informal conversation with a recent grad on his career journey since medical school, the decision on whether to pursue residency, finding roles in industry, and much more! Don Barriga will be served.
 
-📍 Location: JMEC 505 E/W
+📍 **Location:** JMEC 505 E/W
 
-📆 Date: December 8, 12-1pm
+📆 **Date:** December 8, 12-1pm
